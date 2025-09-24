@@ -1,0 +1,14 @@
+C:\Users\liopr\Desktop\Test111\GitProject\bin\Debug\net6.0\GitPracticeProject.exe
+C:\Users\liopr\Desktop\Test111\GitProject\bin\Debug\net6.0\GitPracticeProject.deps.json
+C:\Users\liopr\Desktop\Test111\GitProject\bin\Debug\net6.0\GitPracticeProject.runtimeconfig.json
+C:\Users\liopr\Desktop\Test111\GitProject\bin\Debug\net6.0\GitPracticeProject.dll
+C:\Users\liopr\Desktop\Test111\GitProject\bin\Debug\net6.0\GitPracticeProject.pdb
+C:\Users\liopr\Desktop\Test111\GitProject\obj\Debug\net6.0\GitPracticeProject.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\liopr\Desktop\Test111\GitProject\obj\Debug\net6.0\GitPracticeProject.AssemblyInfoInputs.cache
+C:\Users\liopr\Desktop\Test111\GitProject\obj\Debug\net6.0\GitPracticeProject.AssemblyInfo.cs
+C:\Users\liopr\Desktop\Test111\GitProject\obj\Debug\net6.0\GitPracticeProject.csproj.CoreCompileInputs.cache
+C:\Users\liopr\Desktop\Test111\GitProject\obj\Debug\net6.0\GitPracticeProject.dll
+C:\Users\liopr\Desktop\Test111\GitProject\obj\Debug\net6.0\refint\GitPracticeProject.dll
+C:\Users\liopr\Desktop\Test111\GitProject\obj\Debug\net6.0\GitPracticeProject.pdb
+C:\Users\liopr\Desktop\Test111\GitProject\obj\Debug\net6.0\GitPracticeProject.genruntimeconfig.cache
+C:\Users\liopr\Desktop\Test111\GitProject\obj\Debug\net6.0\ref\GitPracticeProject.dll
